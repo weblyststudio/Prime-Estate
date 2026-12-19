@@ -8,6 +8,8 @@ export const site = {
   name: "Prime Estate & Consultants",
   shortName: "Prime Estate",
   descriptor: "Authorized Real Estate Brokerage",
+  /** Live address, used for link previews. Change this if you move to a new domain. */
+  url: "https://prime-estate-weblyst.vercel.app",
   tagline:
     "Verified Residential & Commercial Properties Across DHA, Bahria Town & Prime Societies",
   description:

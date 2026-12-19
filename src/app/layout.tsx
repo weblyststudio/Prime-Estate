@@ -18,12 +18,8 @@ const instrument = Instrument_Serif({
   display: "swap",
 });
 
-/** Absolute site URL for share images. Vercel sets these automatically. */
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
-  ? process.env.NEXT_PUBLIC_SITE_URL
-  : process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000";
+/** Absolute site URL for share images (set in src/config/site.ts; env var can override). */
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || site.url;
 
 const title = `${site.name} | Verified DHA & Bahria Town Properties`;
 

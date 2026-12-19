@@ -18,7 +18,7 @@ npm run lint
 
 1. Push this folder to a GitHub repository.
 2. In Vercel, **Add New → Project** and import the repo. No settings or environment variables are needed.
-3. The link-preview image (`src/app/opengraph-image.tsx`) is generated during the build, and Vercel fills in the site URL automatically.
+3. The link-preview image (`src/app/opengraph-image.tsx`) is generated during the build. Its address comes from `url` in `src/config/site.ts`, so update that if the domain changes.
    If you use a custom domain, you can set `NEXT_PUBLIC_SITE_URL=https://yourdomain.com` in Vercel.
 
 `public/og-image.png` is a ready-made 1200×630 copy of the preview image, so you can upload it anywhere by hand (Facebook ads, LinkedIn, a portfolio site).
